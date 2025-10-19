@@ -1,0 +1,1 @@
+My project partner is Samuel and we worked on Simple Login Authentication.
